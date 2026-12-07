@@ -48,3 +48,7 @@ input.setAttribute("type", "password");
 input.removeAttribute("placeholder");
 
 
+// DOM TRAVERSAL
+
+// Element.parentElement us html element ka parent deta ha aur us ka object refrence return karta ha 
+
